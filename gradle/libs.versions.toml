@@ -1,6 +1,6 @@
 [versions]
 kotlin = "2.4.21"
-ktor = "3.6.1"
+ktor = "3.6.2"
 kotlinx-serialization = "1.13.0"
 okhttp = "5.5.1"
 sqlite = "3.54.1.0"
